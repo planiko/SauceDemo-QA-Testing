@@ -1,0 +1,101 @@
+﻿Test Case ID,Title,Automation Type,Smoke,Regression,Test Class,Test Method
+TC_001,Verify that user can log in with valid credentials,Selenium,Yes,Yes,LoginTest,loginWithValidCredentials
+TC_002,Verify that the login form can be completed using only the keyboard,None,No,Yes,,
+TC_003,Verify that user cannot log in with invalid username,Selenium,No,Yes,LoginTest,loginWithInvalidUsername
+TC_004,Verify that user cannot log in with invalid password,Selenium,Yes,Yes,LoginTest,loginWithInvalidPassword
+TC_005,Verify that user cannot log in with invalid username and invalid password,Selenium,No,Yes,LoginTest,loginWithInvalidCredentials
+TC_006,Verify that locked-out user cannot log in with valid credentials,Selenium,No,Yes,LoginTest,loginWithLockedOutUser
+TC_007,"Verify that user cannot log in with empty ""Username"" field",Selenium,No,Yes,LoginTest,loginWithEmptyUsername
+TC_008,"Verify that user cannot log in with empty ""Password"" field",Selenium,No,Yes,LoginTest,loginWithEmptyPassword
+TC_009,Verify that user cannot log in with both credential fields empty,Selenium,No,Yes,LoginTest,loginWithEmptyCredentials
+TC_010,Verify that user cannot log in with incorrect username capitalization,Selenium,No,Yes,LoginTest,loginWithUppercaseUsername
+TC_011,Verify that user cannot log in with incorrect password capitalization,Selenium,No,Yes,LoginTest,loginWithUppercasePassword
+TC_012,Verify that user cannot log in with space after username,Selenium,No,Yes,LoginTest,loginWithTrailingSpace
+TC_013,Verify that user can log in after a failed login attempt,Selenium,No,Yes,LoginTest,loginAfterFailedAttempt
+TC_014,"Verify that available products are displayed on ""Products"" page",Selenium,Yes,Yes,ProductInventoryTest,availableProductsAreDisplayed
+TC_015,Verify that clicking product name opens corresponding product details page,Selenium,No,Yes,ProductInventoryTest,openDetailsByProductName
+TC_016,Verify that clicking product image opens corresponding product details page,Selenium,No,Yes,ProductInventoryTest,openDetailsByProductImage
+TC_017,"Verify that product image for ""Test.allTheThings() T-Shirt (Red)"" shows correct product",None,No,Yes,,
+TC_018,"Verify that selecting ""Name (A to Z)"" sorts products in alphabetical order",Selenium,No,Yes,ProductSortingTest,sortProductsByNameAscending
+TC_019,"Verify that selecting ""Name (Z to A)"" sorts products in reverse alphabetical order",Selenium,No,Yes,ProductSortingTest,sortProductsByNameDescending
+TC_020,"Verify that selecting ""Price (low to high)"" sorts products by price in ascending order",Selenium,No,Yes,ProductSortingTest,sortProductsByPriceAscending
+TC_021,"Verify that selecting ""Price (high to low)"" sorts products by price in descending order",Selenium,No,Yes,ProductSortingTest,sortProductsByPriceDescending
+TC_022,"Verify that product name and price match between ""Products"" and product details pages",Selenium,No,Yes,ProductDetailsTest,productNameAndPriceMatch
+TC_023,"Verify that clicking ""Back to products"" returns user to ""Products"" page",Selenium,No,Yes,ProductDetailsTest,returnToProducts
+TC_024,Verify that user can add product to cart from product details page,Selenium,No,Yes,ProductDetailsTest,addProductFromDetails
+TC_025,Verify that user can remove product from cart on product details page,Selenium,No,Yes,ProductDetailsTest,removeProductFromDetails
+TC_026,"Verify that cart button state is consistent between ""Products"" and product details pages",None,No,Yes,,
+TC_027,Verify that opening empty cart displays no products,Selenium,No,Yes,ShoppingCartTest,emptyCartDisplaysNoProducts
+TC_028,"Verify that user can add one product to cart from ""Products"" page",Selenium,Yes,Yes,ShoppingCartTest,addOneProduct
+TC_029,"Verify that user can add multiple products to cart from ""Products"" page",Selenium,No,Yes,ShoppingCartTest,addMultipleProducts
+TC_030,"Verify that user can add all available products to cart from ""Products"" page",None,No,Yes,,
+TC_031,"Verify that user can remove product from cart on ""Products"" page",Selenium,No,Yes,ShoppingCartTest,removeProductFromProductsPage
+TC_032,"Verify that user can remove product from cart on ""Your Cart"" page",Selenium,Yes,Yes,ShoppingCartTest,removeProductFromCartPage
+TC_033,Verify that user can remove all products from cart,Selenium,No,Yes,ShoppingCartTest,removeAllProducts
+TC_034,"Verify that clicking ""Continue Shopping"" redirects user to ""Products"" page",Selenium,No,Yes,ShoppingCartTest,continueShopping
+TC_035,"Verify that clicking ""Checkout"" opens ""Checkout: Your Information"" page",Selenium,No,Yes,ShoppingCartTest,proceedToCheckout
+TC_036,Verify that user cannot proceed to checkout with empty cart,None,No,Yes,,
+TC_037,"Verify that product price in cart matches price on ""Products"" page",Selenium,No,Yes,ShoppingCartTest,cartPriceMatchesProductPrice
+TC_038,Verify that cart retains selected products after page refresh,Selenium,No,Yes,ShoppingCartTest,cartRetainsProductsAfterRefresh
+TC_039,"Verify that cart retains products after clicking ""Continue Shopping""",None,No,Yes,,
+TC_040,Verify that sorting products does not change cart contents,None,No,Yes,,
+TC_041,Verify that user can continue to checkout overview with valid customer information,Selenium,Yes,Yes,CheckoutInformationTest,continueWithValidInformation
+TC_042,Verify that user can continue to checkout overview with Serbian Latin characters in names,Selenium,No,Yes,CheckoutInformationTest,continueWithSerbianLatinNames
+TC_043,Verify that the checkout form can be completed using only the keyboard,None,No,Yes,,
+TC_044,"Verify that clicking ""Cancel"" on checkout information page redirects user to ""Your Cart"" page",Selenium,No,Yes,CheckoutInformationTest,cancelCheckoutInformation
+TC_045,"Verify that user cannot continue to checkout overview with empty ""First Name"" field",Selenium,No,Yes,CheckoutInformationTest,checkoutWithoutFirstName
+TC_046,"Verify that user cannot continue to checkout overview with empty ""Last Name"" field",Selenium,No,Yes,CheckoutInformationTest,checkoutWithoutLastName
+TC_047,"Verify that user cannot continue to checkout overview with empty ""Zip/Postal Code"" field",Selenium,No,Yes,CheckoutInformationTest,checkoutWithoutPostalCode
+TC_048,Verify that user cannot continue to checkout overview with all information fields empty,Selenium,No,Yes,CheckoutInformationTest,checkoutWithEmptyInformation
+TC_049,"Verify that user cannot continue to checkout overview with spaces only in ""First Name"" field",None,No,Yes,,
+TC_050,"Verify that user cannot continue to checkout overview with numbers only in ""First Name"" field",None,No,Yes,,
+TC_051,Verify that user can continue to checkout overview after entering missing postal code,None,No,Yes,,
+TC_052,Verify that checkout overview displays products selected in cart,None,No,Yes,,
+TC_053,Verify that item total equals sum of selected product prices,Selenium,No,Yes,CheckoutOverviewTest,itemTotalEqualsSumOfProductPrices
+TC_054,Verify that displayed tax equals 8% of item total rounded to cents,Selenium,No,Yes,CheckoutOverviewTest,taxEqualsEightPercentOfItemTotal
+TC_055,Verify that order total equals subtotal plus tax,Selenium,Yes,Yes,CheckoutOverviewTest,orderTotalEqualsItemTotalPlusTax
+TC_056,"Verify that clicking ""Cancel"" on checkout overview redirects user to ""Products"" page",None,No,Yes,,
+TC_057,"Verify that clicking ""Finish"" completes order",Selenium,Yes,Yes,OrderConfirmationTest,completeOrder
+TC_058,Verify that cart is empty after order completion,Selenium,No,Yes,OrderConfirmationTest,cartIsEmptyAfterOrderCompletion
+TC_059,"Verify that clicking ""Back Home"" redirects user to ""Products"" page",None,No,Yes,,
+TC_060,"Verify that user can download PDF order by clicking ""Generate PDF order"" button",None,No,Yes,,
+TC_061,Verify that order confirmation remains displayed after page refresh,None,No,Yes,,
+TC_062,Verify that user can open and close navigation menu,None,No,Yes,,
+TC_063,"Verify that clicking ""All Items"" redirects user to ""Products"" page",None,No,Yes,,
+TC_064,"Verify that clicking ""About"" opens Sauce Labs website",None,No,Yes,,
+TC_065,"Verify that clicking ""Reset App State"" clears cart",Selenium,No,Yes,NavigationMenuTest,resetAppStateClearsCart
+TC_066,"Verify that clicking ""Reset App State"" restores ""Add to cart"" buttons",None,No,Yes,,
+TC_067,"Verify that additional products load when user scrolls down on ""Dynamic Catalog - Lazy Load"" page",Selenium,No,Yes,NavigationMenuTest,additionalProductsLoadOnScroll
+TC_068,Verify that footer social media links open corresponding websites,None,No,Yes,,
+TC_069,"Verify that user remains logged in after refreshing ""Products"" page",Selenium,No,Yes,LogoutAndSessionTest,sessionPersistsAfterRefresh
+TC_070,Verify that user can log out,Selenium,Yes,Yes,LogoutAndSessionTest,logout
+TC_071,Verify that user can log in again after logout,None,No,Yes,,
+TC_072,Verify that user cannot access protected pages without logging in,Selenium,Yes,Yes,LogoutAndSessionTest,accessProtectedPagesWithoutLogin
+TC_073,Verify that user cannot return to protected page using browser Back button after logout,Selenium,No,Yes,LogoutAndSessionTest,returnToProtectedPageAfterLogout
+TC_074,"Verify that product images displayed for ""problem_user"" match corresponding products",None,No,Yes,,
+TC_075,"Verify that ""problem_user"" can open correct product details page",Selenium,No,Yes,SpecialUserAccountsTest,openCorrectDetailsAsProblemUser
+TC_076,"Verify that ""problem_user"" can add product to cart",None,No,Yes,,
+TC_077,"Verify that ""problem_user"" can remove product on ""Your Cart"" page",None,No,Yes,,
+TC_078,"Verify that ""problem_user"" can continue to checkout overview with valid information",Selenium,No,Yes,SpecialUserAccountsTest,checkoutAsProblemUser
+TC_079,"Verify that ""error_user"" can sort products by price in ascending order",Selenium,No,Yes,SpecialUserAccountsTest,sortByPriceAsErrorUser
+TC_080,"Verify that ""error_user"" can add all available products to cart",None,No,Yes,,
+TC_081,"Verify that ""error_user"" can remove selected product from ""Products"" page",None,No,Yes,,
+TC_082,"Verify that ""error_user"" can remove one product from ""Your Cart"" page",None,No,Yes,,
+TC_083,"Verify that ""error_user"" can continue to checkout overview with valid customer information",Selenium,No,Yes,SpecialUserAccountsTest,checkoutAsErrorUser
+TC_084,"Verify that ""error_user"" can complete order by clicking ""Finish"" button",None,No,Yes,,
+TC_085,"Verify that shopping cart icon is correctly positioned on ""Products"" page for ""visual_user""",None,No,Yes,,
+TC_086,"Verify that product image for ""Sauce Labs Backpack"" shows correct product for ""visual_user""",None,No,Yes,,
+TC_087,"Verify that product names are correctly aligned for ""visual_user""",None,No,Yes,,
+TC_088,"Verify that ""Add to cart"" buttons are positioned within product cards for ""visual_user""",None,No,Yes,,
+TC_089,"Verify that product prices are consistent for ""standard_user"" and ""visual_user""",Selenium,No,Yes,SpecialUserAccountsTest,productPricesMatchForStandardAndVisualUser
+TC_090,"Verify that product prices remain unchanged after refreshing ""Products"" page for ""visual_user""",Selenium,No,Yes,SpecialUserAccountsTest,visualUserPricesRemainAfterRefresh
+TC_091,"Verify that all product prices are displayed with two decimal places for ""visual_user""",Selenium,No,Yes,SpecialUserAccountsTest,visualUserPricesHaveTwoDecimalPlaces
+TC_092,"Verify that ""visual_user"" can sort products by price in ascending order",Selenium,No,Yes,SpecialUserAccountsTest,sortPriceAscendingAsVisualUser
+TC_093,"Verify that ""visual_user"" can sort products by price in descending order",Selenium,No,Yes,SpecialUserAccountsTest,sortPriceDescendingAsVisualUser
+TC_094,"Verify that ""visual_user"" can proceed to checkout from ""Your Cart"" page",None,No,Yes,,
+TC_095,"Verify that ""performance_glitch_user"" can log in with valid credentials",None,No,Yes,,
+TC_096,Verify that user can purchase one product and log out,Selenium,Yes,Yes,EndToEndTest,purchaseOneProductAndLogOut
+TC_097,Verify that user can purchase multiple products,Selenium,No,Yes,EndToEndTest,purchaseMultipleProducts
+TC_098,Verify that user can purchase remaining products after sorting and removing unwanted product,None,No,Yes,,
+TC_099,Verify that user can complete order after correcting missing checkout information,None,No,Yes,,
+TC_100,Verify that user can complete order after canceling checkout,None,No,Yes,,

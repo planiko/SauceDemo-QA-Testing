@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Smoke Suite">
+    <test name="SauceDemo Smoke Suite">
+        <classes>
+            <class name="Tests.LoginTest">
+                <methods>
+                    <include name="loginWithValidCredentials"/>
+                    <include name="loginWithInvalidPassword"/>
+                </methods>
+            </class>
+            <class name="Tests.ProductInventoryTest">
+                <methods>
+                    <include name="availableProductsAreDisplayed"/>
+                </methods>
+            </class>
+            <class name="Tests.ShoppingCartTest">
+                <methods>
+                    <include name="addOneProduct"/>
+                    <include name="removeProductFromCartPage"/>
+                </methods>
+            </class>
+            <class name="Tests.CheckoutInformationTest">
+                <methods>
+                    <include name="continueWithValidInformation"/>
+                </methods>
+            </class>
+            <class name="Tests.CheckoutOverviewTest">
+                <methods>
+                    <include name="orderTotalEqualsItemTotalPlusTax"/>
+                </methods>
+            </class>
+            <class name="Tests.OrderConfirmationTest">
+                <methods>
+                    <include name="completeOrder"/>
+                </methods>
+            </class>
+            <class name="Tests.LogoutAndSessionTest">
+                <methods>
+                    <include name="logout"/>
+                    <include name="accessProtectedPagesWithoutLogin"/>
+                </methods>
+            </class>
+            <class name="Tests.EndToEndTest">
+                <methods>
+                    <include name="purchaseOneProductAndLogOut"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
